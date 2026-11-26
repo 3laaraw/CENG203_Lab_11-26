@@ -22,6 +22,7 @@ int main()                          // the ONLY main() of the project
         case 3:  runWeek03(); break;
         case 4:  runWeek04(); break;
         case 5:  runWeek05(); break;
+
         case 6:  runWeek06(); break;
         case 7:  runWeek07(); break;
         case 0:  cout << "Bye!" << endl; break;
